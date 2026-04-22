@@ -1,0 +1,13 @@
+# Spark/Hadoop temporary files
+spark/data/checkpoint_kpi/
+**/state/
+**/*.crc
+**/.DS_Store
+
+# Python environment
+venv/
+__pycache__/
+*.pyc
+
+# Docker
+.data/
